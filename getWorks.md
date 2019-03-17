@@ -1,6 +1,6 @@
 # GET `/works`
 
-See the [api reference](https://app.swaggerhub.com/apis-docs/doc212/Theros/1.0.0#/works/getWorks)
+[api reference](https://app.swaggerhub.com/apis-docs/doc212/Theros/1.0.0#/works/getWorks)
 
 Returns all the works relevant to a teacher.
 Given a teacher:
