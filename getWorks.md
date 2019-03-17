@@ -2,7 +2,7 @@
 
 [api reference](https://app.swaggerhub.com/apis-docs/doc212/Theros/1.0.0#/works/getWorks)
 
-Returns all the works relevant to a teacher.
+Returns all the works relevant to a teacher.  
 Given a teacher:
 - fetch all of the classes he teaches in
 - fetch all the students of all those classes
